@@ -131,7 +131,7 @@ def resolve_adapter(adapter: str, first_line: str, source_name: str) -> str:
 
     suffix = Path(source_name).suffix.lower()
     stripped = first_line.lstrip()
-    if suffix == ".json" or stripped.startswith("{"):
+    if suffix in {".json", ".jsonl"} or stripped.startswith("{"):
         return "json"
     if "%ASA-" in first_line or "asa" in source_name.lower():
         return "cisco-asa"
