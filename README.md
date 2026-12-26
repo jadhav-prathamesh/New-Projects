@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:06b6d4&height=175&section=header&text=DevOps%20Incident%20Analyzer&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Zero-Dependency%20Rule-Based%20Log%20Triage%20%C2%B7%20CLI%20%2B%20Built-in%20Web%20UI&descSize=14&descColor=cffafe&descAlignY=63" width="100%" alt="DevOps Incident Analyzer Banner"/>
+<img src="assets/banner.svg" width="100%" alt="DevOps Incident Analyzer Banner"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=680&height=44&lines=Zero%20External%20Dependencies%20%C2%B7%20Pure%20Python%20Stdlib;Auto-Detects%20Text%2C%20JSONL%20%26%20Cisco%20ASA%20Logs;CLI%20%28text%20%2F%20json%20%2F%20markdown%29%20%2B%20Built-in%20Web%20UI" alt="DevOps Incident Analyzer Typing Animation"/>
 
 <br/>
 
@@ -140,6 +144,6 @@ No API keys or `.env` files are required.
 
 Built by [Prathamesh Jadhav](https://github.com/jadhav-prathamesh) · [LinkedIn](https://www.linkedin.com/in/prathmesh--jadhav) · [Apache 2.0 License](LICENSE)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0369a1,100:0f172a&height=85&section=footer" width="100%" alt="Footer Wave"/>
+<sub><em>Instant deterministic triage when dependencies aren't an option.</em></sub>
 
 </div>
